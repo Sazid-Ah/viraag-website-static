@@ -28,6 +28,7 @@ export default function Footer() {
               <li><a href="/#safety">Safety Center</a></li>
               <li><Link href="/privacy">Privacy Policy</Link></li>
               <li><Link href="/terms">Terms of Service</Link></li>
+              <li><Link href="/delete-account">Delete Account</Link></li>
               <li><a href="/#faq">FAQ</a></li>
             </ul>
           </div>
