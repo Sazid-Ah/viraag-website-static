@@ -28,6 +28,7 @@ export default function Footer() {
               <li><a href="/#safety">Safety Center</a></li>
               <li><Link href="/privacy">Privacy Policy</Link></li>
               <li><Link href="/terms">Terms of Service</Link></li>
+              <li><Link href="/child-safety">Child Safety</Link></li>
               <li><Link href="/delete-account">Delete Account</Link></li>
               <li><a href="/#faq">FAQ</a></li>
             </ul>
@@ -36,15 +37,19 @@ export default function Footer() {
           <div>
             <h4>Contact</h4>
             <ul>
-              <li><a href="mailto:support@viraag.app">support@viraag.app</a></li>
-              <li><a href="mailto:privacy@viraag.app">privacy@viraag.app</a></li>
-              <li><a href="/#download">viraag.com</a></li>
+              <li><a href="mailto:support@theviraag.com">support@theviraag.com</a></li>
+              <li><a href="mailto:privacy@theviraag.com">privacy@theviraag.com</a></li>
+              <li><a href="/#download">theviraag.com</a></li>
+              <li style={{ fontSize: '0.82rem', lineHeight: 1.45, opacity: 0.85, marginTop: 6 }}>
+                Kranish Innovation Pvt. Ltd.<br />
+                2nd Cross, Bannerghatta Rd, Muneshwara Layout, Gate, Hulimavu, Bengaluru, Karnataka 560076
+              </li>
             </ul>
           </div>
         </div>
 
         <div className="footer-bottom">
-          <span>© 2026 Viraag India Pvt Ltd. All rights reserved.</span>
+          <span>© 2027 Kranish Innovation Pvt. Ltd. All rights reserved.</span>
           <span>Made with ♥ for genuine connections</span>
         </div>
       </div>

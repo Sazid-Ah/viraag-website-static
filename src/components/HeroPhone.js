@@ -14,14 +14,14 @@ import {
 
 const SCENES = [
   {
-    id: 'meera',
+    id: 'matches',
     step: '01 · Smart Discovery',
-    name: 'Meera',
-    age: 24,
-    city: 'Mumbai',
-    tags: 'Coffee · Indie Music',
-    image: '/images/match-meera.jpg',
-    distance: '2 km away',
+    name: 'Matches',
+    age: null,
+    city: 'Near You',
+    tags: 'Verified · Online Now',
+    image: '/images/app-matches-preview.jpg',
+    distance: 'Nearby',
     toast: "It's a Match!",
     tilt: '-3deg',
     chipTop: { icon: 'shield', title: 'Photo Verified', sub: 'Trusted profile badge' },
@@ -33,29 +33,29 @@ const SCENES = [
   {
     id: 'kabir',
     step: '02 · Chat & Stories',
-    name: 'Kabir',
-    age: 27,
-    city: 'Delhi',
-    tags: 'Rooftops · Photography',
-    image: '/images/match-kabir.jpg',
-    distance: '4 km away',
+    name: 'Matches',
+    age: null,
+    city: 'Real-Time Chat',
+    tags: 'Quick-Vibe Filters',
+    image: '/images/app-matches-preview.jpg',
+    distance: 'Online Now',
     toast: 'Super Liked!',
     tilt: '2.5deg',
     chipTop: null,
     chipBottom: null,
-    bubbleLeft: 'Loved your coffee photo ☕',
+    bubbleLeft: 'Loved your profile ❤️',
     bubbleRight: 'Video call tonight? 🎥',
     isCallScene: false,
   },
   {
     id: 'couple',
     step: '03 · HD Video Calls',
-    name: 'Ananya & Rohan',
+    name: 'Matches',
     age: null,
-    city: 'Bengaluru',
-    tags: 'From first hello to first coffee',
-    image: '/images/couple-story.jpg',
-    distance: 'Live Call · 04:12',
+    city: 'Safe & Private',
+    tags: 'Audio & Video Calls',
+    image: '/images/app-matches-preview.jpg',
+    distance: 'Verified Profiles',
     toast: 'Private & Encrypted',
     tilt: '-1.5deg',
     chipTop: null,
@@ -181,111 +181,30 @@ export default function HeroPhone() {
         aria-label="Animated Viraag App Preview"
       >
         <div className="phone-notch" aria-hidden="true" />
-        <div className="phone-screen">
-          <div className="phone-top">
-            <img src="/logo.png" alt="Viraag" />
-            <span className="phone-pill">
-              <span className="live-dot" /> Live
-            </span>
-          </div>
-
-          <div className="deck-stage">
-            <div className="match-card next-layer">
-              <img src={nextScene.image} alt="" className="match-photo" />
-            </div>
-
+        <div
+          className="phone-screen"
+          style={{ padding: 0, background: '#fff', overflow: 'hidden', position: 'relative' }}
+        >
+          <img
+            src="/images/app-matches-preview.jpg"
+            alt="Viraag Mobile App Matches Screen"
+            style={{
+              width: '100%',
+              height: '100%',
+              objectFit: 'cover',
+              objectPosition: 'top center',
+              display: 'block',
+            }}
+          />
+          {matchPop ? (
             <div
-              key={scene.id}
-              className={`match-card active-layer ${
-                swipeDir === 'pass'
-                  ? 'swipe-left'
-                  : swipeDir === 'like' || swipeDir === 'super'
-                    ? 'swipe-right'
-                    : ''
-              }`}
+              className="match-toast hero-toast-pop"
+              style={{ position: 'absolute', top: 52, left: '50%', transform: 'translateX(-50%)', zIndex: 5 }}
             >
-              <img
-                src={scene.image}
-                alt={`${scene.name} on Viraag`}
-                className="match-photo hero-kenburns"
-              />
-              <div className="match-scrim" />
-
-              {scene.isCallScene ? (
-                <div className="hero-wave-pill">
-                  <span className="wave-bars" aria-hidden="true">
-                    <i />
-                    <i />
-                    <i />
-                    <i />
-                    <i />
-                  </span>
-                  <span>HD Video Call · Private</span>
-                </div>
-              ) : null}
-
-              {matchPop && !scene.isCallScene ? (
-                <div className="match-toast hero-toast-pop">
-                  <Heart size={13} fill="currentColor" />
-                  <span>{scene.toast}</span>
-                </div>
-              ) : null}
-
-              <div className="match-info">
-                <div className="match-badges-row">
-                  <span className="match-badge">
-                    <Check size={11} /> Verified
-                  </span>
-                  <span className="match-badge subtle">{scene.distance}</span>
-                </div>
-                <h3>
-                  {scene.age ? `${scene.name}, ${scene.age}` : scene.name}
-                </h3>
-                <p>
-                  {scene.city} · {scene.tags}
-                </p>
-              </div>
+              <Heart size={13} fill="currentColor" />
+              <span>{scene.toast}</span>
             </div>
-          </div>
-
-          {/* Animated bottom timeline bar inside phone */}
-          <div className="hero-reel-progress" aria-hidden="true">
-            <span
-              key={`prog-${index}-${autoPlay}`}
-              className={`hero-reel-fill ${autoPlay ? 'running' : ''}`}
-              style={{ animationDuration: `${SCENE_DURATION_MS}ms` }}
-            />
-          </div>
-
-          <div className="phone-actions">
-            <button
-              type="button"
-              className="p-action pass"
-              onClick={() => triggerAction('pass')}
-              aria-label="Pass"
-              title="Pass"
-            >
-              <X size={20} />
-            </button>
-            <button
-              type="button"
-              className="p-action main hero-heart-pulse"
-              onClick={() => triggerAction('like')}
-              aria-label="Like"
-              title="Like"
-            >
-              <Heart size={24} fill="currentColor" />
-            </button>
-            <button
-              type="button"
-              className="p-action super"
-              onClick={() => triggerAction('super')}
-              aria-label="Super Like"
-              title="Super Like"
-            >
-              <Star size={19} fill="currentColor" />
-            </button>
-          </div>
+          ) : null}
         </div>
       </div>
 

@@ -13,11 +13,11 @@ const SECTIONS = [
   },
   {
     title: '2. Who Is Responsible for Your Data?',
-    body: 'Data Fiduciary / Platform Operator: Kranish Innovation Pvt. Ltd.\nRegistered Office: [Insert complete registered office address]\nPrivacy Contact / Grievance Officer: [Insert name or designation]\nEmail: privacy@theviraag.com\nCustomer Support: support@theviraag.com\nWebsite: https://theviraag.com',
+    body: 'Data Fiduciary / Platform Operator: Kranish Innovation Pvt. Ltd.\nRegistered Office: 2nd Cross, Bannerghatta Rd, Muneshwara Layout, Gate, Hulimavu, Bengaluru, Karnataka 560076\nPrivacy Contact / Grievance Officer: Grievance Officer, Kranish Innovation Pvt. Ltd.\nEmail: privacy@theviraag.com\nCustomer Support: support@theviraag.com\nWebsite: https://theviraag.com',
   },
   {
     title: '3. Personal Data We May Collect',
-    body: 'Depending on the features you choose and the permissions you grant, Viraag may process: (a) account details such as name, date of birth/age, mobile number, email address and authentication tokens; (b) profile details such as photographs, stories, bio, city, gender identity, sexual orientation, lifestyle & habits, partner preferences and relationship intentions; (c) verification information such as a live selfie photo submitted during profile verification; (d) search and preference information such as selected city, identity, age range, distance and partner filters; (e) communications such as chat messages, voice notes, images/attachments, story replies, reports, support messages and appointment requests; (f) transaction information such as subscription purchases (Viraag Basic, Standard, Premium), appointment bookings, payment status, refunds and transaction references; (g) technical information such as device type, operating system, app version, IP address, push notification tokens, log data and crash/security events; and (h) approximate or precise location information when you grant location permission to display distance and nearby matches.',
+    body: 'Depending on the features you choose and the permissions you grant, Viraag may process: (a) account details such as name, date of birth/age, mobile number, email address and authentication tokens; (b) profile details such as photographs, stories, bio, city, gender identity, sexual orientation, lifestyle & habits, partner preferences and relationship intentions; (c) verification information such as a live selfie photo submitted during profile verification; (d) search and preference information such as selected city, identity, age range, distance and partner filters; (e) communications such as chat messages, voice notes, images/attachments, story replies, reports and support messages; (f) transaction information such as subscription purchases (Viraag Basic, Standard, Premium), payment status, refunds and transaction references; (g) technical information such as device type, operating system, app version, IP address, push notification tokens, log data and crash/security events; and (h) approximate or precise location information when you grant location permission to display distance and nearby matches.',
   },
   {
     title: '4. Sensitive and Personal Profile Information',
@@ -25,7 +25,7 @@ const SECTIONS = [
   },
   {
     title: '5. How We Use Personal Data',
-    body: 'We may use personal data to: (a) create and manage accounts; (b) display profiles and provide city-, distance-, identity- and preference-based search; (c) enable user-initiated communication, stories, voice notes, audio/video calls and subscription features; (d) process subscription payments and maintain transaction records; (e) arrange Love Guru appointments and provide requested relationship guidance (where offered); (f) verify profiles, reduce fake accounts, detect fraud and enforce platform rules; (g) receive, investigate and respond to harassment, safety, privacy and payment complaints; (h) provide customer support and service notices; (i) maintain, secure, troubleshoot and improve the App; (j) comply with legal obligations and respond to lawful requests; and (k) protect the rights, safety and property of users and the Company. We will not use personal data for a materially different purpose without giving notice and obtaining consent or another lawful basis required by applicable law.',
+    body: 'We may use personal data to: (a) create and manage accounts; (b) display profiles and provide city-, distance-, identity- and preference-based search; (c) enable user-initiated communication, stories, voice notes, audio/video calls and subscription features; (d) process subscription payments and maintain transaction records; (e) verify profiles, reduce fake accounts, detect fraud and enforce platform rules; (f) receive, investigate and respond to harassment, safety, privacy and payment complaints; (g) provide customer support and service notices; (h) maintain, secure, troubleshoot and improve the App; (i) comply with legal obligations and respond to lawful requests; and (j) protect the rights, safety and property of users and the Company. We will not use personal data for a materially different purpose without giving notice and obtaining consent or another lawful basis required by applicable law.',
   },
   {
     title: '6. Consent and Your Choices',
@@ -40,8 +40,8 @@ const SECTIONS = [
     body: "Messages, voice notes and other communications may be processed to deliver chat services, enable blocking/reporting, investigate alleged violations, protect users, resolve disputes and comply with law. Access to private communications is restricted to authorised personnel and only where reasonably necessary for these purposes, subject to applicable law and the App's technical design. If you report a user, the information you submit and relevant account or interaction details may be reviewed by the safety team. Do not assume that chats are end-to-end encrypted unless the App expressly states this.",
   },
   {
-    title: '9. Support and Love Guru Appointments',
-    body: 'When you contact customer support, we may process your contact details, complaint description, attachments and case history to respond and investigate. If Love Guru appointments are offered, we may process booking details, contact information, appointment preferences and payment status to arrange the service. Relationship guidance is not medical, psychological or legal treatment. Call recording, transcription or monitoring is not enabled unless Viraag first gives an appropriate notice and obtains any consent required by law.',
+    title: '9. Customer Support',
+    body: 'When you contact customer support, we may process your contact details, complaint description, attachments and case history to respond and investigate. Call recording, transcription or monitoring is not enabled unless Viraag first gives an appropriate notice and obtains any consent required by law.',
   },
   {
     title: '10. Payments and Subscriptions',
@@ -53,7 +53,7 @@ const SECTIONS = [
   },
   {
     title: '12. When We Share Personal Data',
-    body: "We may share the minimum necessary personal data with: (a) hosting, cloud storage and technical service providers; (b) payment gateways (such as Razorpay) and fraud-prevention providers; (c) real-time call and push-notification providers (such as Agora and Google Firebase Cloud Messaging); (d) customer support or appointment service providers, if engaged; (e) professional advisers, auditors and insurers where necessary; and (f) government, law-enforcement or regulatory authorities where disclosure is required or legally permitted. Service providers are bound by appropriate confidentiality, security and data-processing obligations. We do not sell users' personal data and do not share sensitive profile information with advertisers for independent marketing.",
+    body: "We may share the minimum necessary personal data with: (a) hosting, cloud storage and technical service providers; (b) payment gateways (such as Razorpay) and fraud-prevention providers; (c) real-time call and push-notification providers (such as Agora and Google Firebase Cloud Messaging); (d) customer support service providers, if engaged; (e) professional advisers, auditors and insurers where necessary; and (f) government, law-enforcement or regulatory authorities where disclosure is required or legally permitted. Service providers are bound by appropriate confidentiality, security and data-processing obligations. We do not sell users' personal data and do not share sensitive profile information with advertisers for independent marketing.",
   },
   {
     title: '13. International Data Transfers',
@@ -85,7 +85,7 @@ const SECTIONS = [
   },
   {
     title: '20. Grievance Redressal and Privacy Contact',
-    body: 'For privacy questions, requests or complaints, contact: Privacy Contact / Grievance Officer: [Insert name/designation]; Email: privacy@theviraag.com; Postal Address: [Insert registered office address of Kranish Innovation Pvt. Ltd.]; Support Email: support@theviraag.com. We will acknowledge and address grievances within the timelines required by applicable law. You may also approach the relevant statutory authority or Data Protection Board, as provided by law.',
+    body: 'For privacy questions, requests or complaints, contact: Privacy Contact / Grievance Officer: Grievance Officer, Kranish Innovation Pvt. Ltd.; Email: privacy@theviraag.com; Postal Address: 2nd Cross, Bannerghatta Rd, Muneshwara Layout, Gate, Hulimavu, Bengaluru, Karnataka 560076; Support Email: support@theviraag.com. We will acknowledge and address grievances within the timelines required by applicable law. You may also approach the relevant statutory authority or Data Protection Board, as provided by law.',
   },
   {
     title: '21. Acceptance',

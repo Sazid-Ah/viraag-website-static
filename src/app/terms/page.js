@@ -117,7 +117,7 @@ const SECTIONS = [
   },
   {
     title: '28. Grievance Redressal',
-    body: 'Company: Kranish Innovation Pvt. Ltd.\nApplication: Viraag\nGrievance Officer: [Insert Name / Designation]\nGrievance Email: privacy@theviraag.com\nRegistered Office: [Insert Registered Company Address]\nCustomer Support: support@theviraag.com\nComplaints will be handled within timelines prescribed by applicable law.',
+    body: 'Company: Kranish Innovation Pvt. Ltd.\nApplication: Viraag\nGrievance Officer: Grievance Officer, Kranish Innovation Pvt. Ltd.\nGrievance Email: privacy@theviraag.com\nRegistered Office: 2nd Cross, Bannerghatta Rd, Muneshwara Layout, Gate, Hulimavu, Bengaluru, Karnataka 560076\nCustomer Support: support@theviraag.com\nComplaints will be handled within timelines prescribed by applicable law.',
   },
   {
     title: '29. Acceptance of Terms',
