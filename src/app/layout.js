@@ -9,6 +9,9 @@ export const metadata = {
     icon: '/icon.png',
     apple: '/icon.png',
   },
+  verification: {
+    google: 'ZeD69X8wK4N0oMZdIcVrT3L3ziZHmv9Qj5gHDDvvadk',
+  },
 };
 
 export default function RootLayout({ children }) {
