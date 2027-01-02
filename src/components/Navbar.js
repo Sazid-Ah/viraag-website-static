@@ -17,16 +17,16 @@ export default function Navbar({ simple = false }) {
         {!simple ? (
           <>
             <ul className="nav-links">
-              <li><a href="#features">Features</a></li>
-              <li><a href="#how-it-works">How It Works</a></li>
-              <li><a href="#plans">Plans</a></li>
-              <li><a href="#safety">Safety</a></li>
-              <li><a href="#faq">FAQ</a></li>
+              <li><Link href="/features">Features</Link></li>
+              <li><Link href="/how-it-works">How It Works</Link></li>
+              <li><Link href="/plans">Plans</Link></li>
+              <li><Link href="/safety">Safety</Link></li>
+              <li><Link href="/faq">FAQ</Link></li>
             </ul>
 
             <div className="nav-actions">
-              <a href="#safety" className="btn btn-outline">Safety Center</a>
-              <a href="#download" className="btn btn-primary">Download App</a>
+              <Link href="/safety" className="btn btn-outline">Safety Center</Link>
+              <Link href="/download" className="btn btn-primary">Download App</Link>
             </div>
 
             <button
@@ -48,14 +48,14 @@ export default function Navbar({ simple = false }) {
 
       {!simple && open ? (
         <nav className="mobile-menu" aria-label="Mobile Navigation">
-          <a href="#features" onClick={() => setOpen(false)}>Features</a>
-          <a href="#how-it-works" onClick={() => setOpen(false)}>How It Works</a>
-          <a href="#plans" onClick={() => setOpen(false)}>Plans</a>
-          <a href="#safety" onClick={() => setOpen(false)}>Safety</a>
-          <a href="#faq" onClick={() => setOpen(false)}>FAQ</a>
-          <a href="#download" className="btn btn-primary" style={{ marginTop: 8 }} onClick={() => setOpen(false)}>
+          <Link href="/features" onClick={() => setOpen(false)}>Features</Link>
+          <Link href="/how-it-works" onClick={() => setOpen(false)}>How It Works</Link>
+          <Link href="/plans" onClick={() => setOpen(false)}>Plans</Link>
+          <Link href="/safety" onClick={() => setOpen(false)}>Safety</Link>
+          <Link href="/faq" onClick={() => setOpen(false)}>FAQ</Link>
+          <Link href="/download" className="btn btn-primary" style={{ marginTop: 8 }} onClick={() => setOpen(false)}>
             Download App
-          </a>
+          </Link>
         </nav>
       ) : null}
     </header>

@@ -194,20 +194,20 @@ export default function HomePage() {
               </p>
 
               <div className="store-row">
-                <a href="#download" className="store-btn">
+                <Link href="/download" className="store-btn">
                   <span style={{ fontSize: 22 }}>▶</span>
                   <span>
                     <small>Get it on</small>
                     <strong>Google Play</strong>
                   </span>
-                </a>
-                <a href="#download" className="store-btn secondary">
+                </Link>
+                <Link href="/download" className="store-btn secondary">
                   <span style={{ fontSize: 22 }}></span>
                   <span>
                     <small>Coming soon on</small>
                     <strong>App Store</strong>
                   </span>
-                </a>
+                </Link>
               </div>
 
               <div className="hero-metrics">
@@ -270,9 +270,9 @@ export default function HomePage() {
                 <div className="story-author">Ananya &amp; Rohan</div>
                 <div className="story-meta">Matched in Bengaluru · Together since 2025</div>
                 <div style={{ marginTop: 26 }}>
-                  <a href="#download" className="btn btn-primary">
+                  <Link href="/download" className="btn btn-primary">
                     Start Your Story
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -374,9 +374,9 @@ export default function HomePage() {
                       ))}
                     </ul>
                   </div>
-                  <a href="#download" className={`btn ${plan.btnCls}`} style={{ width: '100%' }}>
+                  <Link href="/download" className={`btn ${plan.btnCls}`} style={{ width: '100%' }}>
                     {plan.cta}
-                  </a>
+                  </Link>
                 </div>
               ))}
             </div>
